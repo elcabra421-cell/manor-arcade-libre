@@ -1,0 +1,19 @@
+MANOR ARCADE
+============
+Software libre y gratuito (GPL-3.0). No pide clave ni registro.
+
+Paquete completo
+  1. Descomprime la carpeta ManorArcade donde quieras (por ejemplo C:\).
+     Evita "Archivos de programa": ahí Windows no deja guardar partidas.
+  2. Si es la primera vez en esta PC, instala VC_redist.x64.exe.
+  3. Copia tus juegos en roms\ (hay una carpeta por consola).
+  4. Algunas consolas piden BIOS: mira bios\LEEME.txt.
+  5. Abre ManorArcade.exe.
+
+Actualizar
+  Desde la app: Novedades > Verificar ahora > Descargar e instalar.
+  A mano: baja ManorArcade-update.zip y descomprímelo encima.
+  Tus juegos, partidas y ajustes no se tocan.
+
+Windows puede avisar "Editor desconocido" porque el programa no está
+firmado: Más información > Ejecutar de todas formas.

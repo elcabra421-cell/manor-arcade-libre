@@ -1,0 +1,21 @@
+ARCHIVOS DE SISTEMA (BIOS)
+==========================
+
+Manor Arcade no incluye BIOS, firmware ni claves: tienen derechos de autor.
+Sácalos de tu propia consola y cópialos aquí.
+
+Funcionan SIN nada extra:
+  NES, SNES, Nintendo 64, Game Boy, Game Boy Advance, Sega Genesis,
+  GameCube, Wii y PSP.
+
+Necesitan archivos:
+  PlayStation     bios\ps1\     SCPH1001.BIN (u otra BIOS de PS1)
+  PlayStation 2   bios\ps2\     cualquier BIOS de PS2 (.bin)
+  Xbox            bios\xbox\    mcpx_1.0.bin, Complex_4627.bin,
+                                eeprom.bin y xbox_hdd.qcow2
+  Nintendo DS     bios\nds\     bios7.bin, bios9.bin y firmware.bin
+  Dreamcast       bios\dc\      dc_boot.bin y dc_flash.bin (recomendado)
+  PlayStation 3   Descarga el firmware gratis de playstation.com, abre
+                  emulators\rpcs3\rpcs3.exe y usa File > Install Firmware.
+  Wii U           Los juegos .wux/.wud necesitan tu keys.txt en
+                  emulators\wiiu\portable\

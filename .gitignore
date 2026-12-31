@@ -1,0 +1,36 @@
+# Compilación y paquetes
+build/
+dist/
+release/
+*.zip
+__pycache__/
+*.py[co]
+
+# Claves privadas
+scraper_keys.py
+server_files/
+
+# Datos del usuario
+data/
+saves/
+roms/
+/settings.ini
+
+# Emuladores, BIOS e instaladores de terceros
+emulators/
+bios/
+VC_redist.x64.exe
+
+# Contenido con derechos de autor o muy pesado
+assets/covers/
+assets/videos/
+assets/music/
+assets/fondos/
+assets/backgrounds/
+assets/intro/
+assets/system_logos/
+
+# Archivos viejos que la app ya no usa
+setup_screen.py
+patch.bat
+Manual_Manor_Arcade.pdf

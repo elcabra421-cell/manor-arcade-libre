@@ -1,0 +1,5 @@
+PyQt6>=6.11
+PyQt6-Fluent-Widgets>=1.11.2
+pygame-ce>=2.5.7
+Pillow>=12.2
+requests>=2.34
